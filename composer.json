@@ -52,8 +52,9 @@
             "@php artisan dev"
         ],
         "format": [
-            "vendor/bin/pest",
-            "vendor/bin/rector"
+            "vendor/bin/rector",
+            "vendor/bin/pint"
+            
         ],
         "test": [
             "@php artisan config:clear --ansi @no_additional_args",
